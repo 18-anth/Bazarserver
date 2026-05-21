@@ -1,0 +1,49 @@
+{
+  "generado_en": "2026-05-20T18:13:51.844432",
+  "empresa": "Bazar & Papeleria Nicole",
+  "modo": "offline_estadistico",
+  "total_insights": 5,
+  "resumen": {
+    "revenue": 165229.78,
+    "margen_pct": 47.8,
+    "sin_stock": 0,
+    "creditos_pendientes": 108935.76
+  },
+  "insights": [
+    {
+      "tipo": "revenue_trend",
+      "impacto": "alto",
+      "titulo": "Revenue con tendencia negativa (-6.4%)",
+      "descripcion": "El revenue del periodo fue $165,229.78 en 1,466 transacciones. Ticket promedio: $112.71.",
+      "accion": "Revisar mix de productos y estrategia de precios inmediatamente."
+    },
+    {
+      "tipo": "margen_saludable",
+      "impacto": "medio",
+      "titulo": "Margen bruto saludable: 47.8%",
+      "descripcion": "Margen de $78,996.34 en el periodo.",
+      "accion": "Identificar categorias de mayor margen para potenciar."
+    },
+    {
+      "tipo": "categoria_lider",
+      "impacto": "medio",
+      "titulo": "Categoria lider: Papel crepe",
+      "descripcion": "'Papel crepe' genero $7,696.10 en 128 transacciones.",
+      "accion": "Asegurar stock suficiente y considerar ampliar surtido."
+    },
+    {
+      "tipo": "alerta_inventario",
+      "impacto": "critico",
+      "titulo": "Alerta de inventario: 0 sin stock, 16 bajo",
+      "descripcion": "Hay 0 productos sin stock y 16 con stock critico. Ventas potenciales en riesgo.",
+      "accion": "Emitir ordenes de reabastecimiento urgente."
+    },
+    {
+      "tipo": "creditos_pendientes",
+      "impacto": "alto",
+      "titulo": "Creditos por cobrar: $108,935.76",
+      "descripcion": "1336 cuentas pendientes. Tasa de cobro: 29.0%.",
+      "accion": "Contactar clientes con credito vencido y establecer plan de cobro."
+    }
+  ]
+}

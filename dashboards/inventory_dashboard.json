@@ -1,0 +1,303 @@
+{
+  "generado_en": "2026-05-20T18:13:50.353076",
+  "empresa": "Bazar & Papeleria Nicole",
+  "kpis": {
+    "valor_total_inventario": 73438.91,
+    "total_skus": 227,
+    "sin_stock": 0,
+    "stock_bajo": 16
+  },
+  "por_local": [
+    {
+      "local": "Tienda",
+      "valor": 37820.67,
+      "productos": 114,
+      "stock_total": 4649
+    },
+    {
+      "local": "Bazar",
+      "valor": 35618.24,
+      "productos": 113,
+      "stock_total": 4624
+    }
+  ],
+  "por_categoria": [
+    {
+      "categoria": "Papel crepe",
+      "valor": 3357.06,
+      "stock": 334,
+      "skus": 7
+    },
+    {
+      "categoria": "Esmaltes y labiales",
+      "valor": 2918.07,
+      "stock": 381,
+      "skus": 8
+    },
+    {
+      "categoria": "Silicona",
+      "valor": 2760.8,
+      "stock": 400,
+      "skus": 8
+    },
+    {
+      "categoria": "Vinchas",
+      "valor": 2710.86,
+      "stock": 240,
+      "skus": 6
+    },
+    {
+      "categoria": "Juguetes",
+      "valor": 2532.24,
+      "stock": 296,
+      "skus": 7
+    },
+    {
+      "categoria": "Cintas",
+      "valor": 2476.75,
+      "stock": 282,
+      "skus": 8
+    },
+    {
+      "categoria": "Reglas",
+      "valor": 2395.65,
+      "stock": 301,
+      "skus": 6
+    },
+    {
+      "categoria": "Perfumes",
+      "valor": 2330.65,
+      "stock": 246,
+      "skus": 6
+    },
+    {
+      "categoria": "Espejos",
+      "valor": 2218.12,
+      "stock": 243,
+      "skus": 4
+    },
+    {
+      "categoria": "Lapiz",
+      "valor": 2199.46,
+      "stock": 165,
+      "skus": 3
+    },
+    {
+      "categoria": "Cajas para obsequios",
+      "valor": 2154.8,
+      "stock": 178,
+      "skus": 3
+    },
+    {
+      "categoria": "Llaveros",
+      "valor": 2153.98,
+      "stock": 249,
+      "skus": 6
+    },
+    {
+      "categoria": "Lamparas dormitorio",
+      "valor": 2061.48,
+      "stock": 297,
+      "skus": 8
+    },
+    {
+      "categoria": "Peluches",
+      "valor": 2043.63,
+      "stock": 419,
+      "skus": 8
+    },
+    {
+      "categoria": "Resaltadores",
+      "valor": 1920.89,
+      "stock": 225,
+      "skus": 5
+    }
+  ],
+  "alertas_sin_stock": [],
+  "alertas_stock_bajo": [
+    {
+      "product_id": 97,
+      "product_name": "Billeteras #1",
+      "category": "Billeteras",
+      "store": "Bazar",
+      "stock": 1
+    },
+    {
+      "product_id": 140,
+      "product_name": "Lapices de colores #2",
+      "category": "Lapices de colores",
+      "store": "Tienda",
+      "stock": 1
+    },
+    {
+      "product_id": 195,
+      "product_name": "Pilas #3",
+      "category": "Pilas",
+      "store": "Tienda",
+      "stock": 1
+    },
+    {
+      "product_id": 206,
+      "product_name": "Cepillo de dientes #1",
+      "category": "Cepillo de dientes",
+      "store": "Tienda",
+      "stock": 1
+    },
+    {
+      "product_id": 44,
+      "product_name": "Pelotas #3",
+      "category": "Pelotas",
+      "store": "Bazar",
+      "stock": 2
+    },
+    {
+      "product_id": 54,
+      "product_name": "Mochilas #3",
+      "category": "Mochilas",
+      "store": "Bazar",
+      "stock": 2
+    },
+    {
+      "product_id": 152,
+      "product_name": "Goma #2",
+      "category": "Goma",
+      "store": "Tienda",
+      "stock": 2
+    },
+    {
+      "product_id": 11,
+      "product_name": "Carteras #3",
+      "category": "Carteras",
+      "store": "Bazar",
+      "stock": 3
+    },
+    {
+      "product_id": 20,
+      "product_name": "Juguetes #6",
+      "category": "Juguetes",
+      "store": "Bazar",
+      "stock": 3
+    },
+    {
+      "product_id": 24,
+      "product_name": "Portarretratos #3",
+      "category": "Portarretratos",
+      "store": "Bazar",
+      "stock": 3
+    },
+    {
+      "product_id": 51,
+      "product_name": "Zapatillas #6",
+      "category": "Zapatillas",
+      "store": "Bazar",
+      "stock": 3
+    },
+    {
+      "product_id": 74,
+      "product_name": "Joyeria #2",
+      "category": "Joyeria",
+      "store": "Bazar",
+      "stock": 3
+    },
+    {
+      "product_id": 127,
+      "product_name": "Papel crepe #7",
+      "category": "Papel crepe",
+      "store": "Tienda",
+      "stock": 3
+    },
+    {
+      "product_id": 50,
+      "product_name": "Zapatillas #5",
+      "category": "Zapatillas",
+      "store": "Bazar",
+      "stock": 5
+    },
+    {
+      "product_id": 89,
+      "product_name": "Esmaltes y labiales #4",
+      "category": "Esmaltes y labiales",
+      "store": "Bazar",
+      "stock": 5
+    },
+    {
+      "product_id": 199,
+      "product_name": "Calculadora #4",
+      "category": "Calculadora",
+      "store": "Tienda",
+      "stock": 5
+    }
+  ],
+  "top_margen": [
+    {
+      "id": 69,
+      "nombre": "Vinchas #3",
+      "categoria": "Vinchas",
+      "margen": 20.48,
+      "stock": 14
+    },
+    {
+      "id": 119,
+      "nombre": "Hojas A4 #3",
+      "categoria": "Hojas A4",
+      "margen": 19.88,
+      "stock": 35
+    },
+    {
+      "id": 59,
+      "nombre": "Loncheras #4",
+      "categoria": "Loncheras",
+      "margen": 19.46,
+      "stock": 60
+    },
+    {
+      "id": 149,
+      "nombre": "Acuarelas #2",
+      "categoria": "Acuarelas",
+      "margen": 19.36,
+      "stock": 60
+    },
+    {
+      "id": 151,
+      "nombre": "Goma #1",
+      "categoria": "Goma",
+      "margen": 19.19,
+      "stock": 57
+    },
+    {
+      "id": 123,
+      "nombre": "Papel crepe #3",
+      "categoria": "Papel crepe",
+      "margen": 19.04,
+      "stock": 72
+    },
+    {
+      "id": 61,
+      "nombre": "Accesorios para fiestas #1",
+      "categoria": "Accesorios para fiestas",
+      "margen": 18.92,
+      "stock": 72
+    },
+    {
+      "id": 95,
+      "nombre": "Audifonos #2",
+      "categoria": "Audifonos",
+      "margen": 18.46,
+      "stock": 64
+    },
+    {
+      "id": 55,
+      "nombre": "Mochilas #4",
+      "categoria": "Mochilas",
+      "margen": 18.46,
+      "stock": 79
+    },
+    {
+      "id": 96,
+      "nombre": "Audifonos #3",
+      "categoria": "Audifonos",
+      "margen": 18.37,
+      "stock": 43
+    }
+  ]
+}

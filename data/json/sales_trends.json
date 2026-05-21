@@ -1,0 +1,281 @@
+{
+  "generated_at": "2026-05-20T13:23:33.385543",
+  "daily_last_30_days": [
+    {
+      "fecha": "2026-04-20",
+      "total": 65587.34,
+      "transacciones": 14
+    },
+    {
+      "fecha": "2026-04-21",
+      "total": 12032.86,
+      "transacciones": 4
+    },
+    {
+      "fecha": "2026-04-22",
+      "total": 36227.22,
+      "transacciones": 8
+    },
+    {
+      "fecha": "2026-04-23",
+      "total": 117326.26,
+      "transacciones": 10
+    },
+    {
+      "fecha": "2026-04-24",
+      "total": 19224.36,
+      "transacciones": 12
+    },
+    {
+      "fecha": "2026-04-25",
+      "total": 25236.55,
+      "transacciones": 5
+    },
+    {
+      "fecha": "2026-04-26",
+      "total": 58728.17,
+      "transacciones": 10
+    },
+    {
+      "fecha": "2026-04-27",
+      "total": 74754.56,
+      "transacciones": 10
+    },
+    {
+      "fecha": "2026-04-28",
+      "total": 23294.52,
+      "transacciones": 5
+    },
+    {
+      "fecha": "2026-04-29",
+      "total": 90064.39,
+      "transacciones": 11
+    },
+    {
+      "fecha": "2026-04-30",
+      "total": 5363.29,
+      "transacciones": 2
+    },
+    {
+      "fecha": "2026-05-01",
+      "total": 7351.82,
+      "transacciones": 3
+    },
+    {
+      "fecha": "2026-05-02",
+      "total": 71377.79,
+      "transacciones": 13
+    },
+    {
+      "fecha": "2026-05-03",
+      "total": 22982.17,
+      "transacciones": 2
+    },
+    {
+      "fecha": "2026-05-04",
+      "total": 29619.420000000002,
+      "transacciones": 2
+    },
+    {
+      "fecha": "2026-05-05",
+      "total": 62749.16,
+      "transacciones": 12
+    },
+    {
+      "fecha": "2026-05-06",
+      "total": 52316.76,
+      "transacciones": 6
+    },
+    {
+      "fecha": "2026-05-07",
+      "total": 30427.81,
+      "transacciones": 11
+    },
+    {
+      "fecha": "2026-05-08",
+      "total": 10630.05,
+      "transacciones": 6
+    },
+    {
+      "fecha": "2026-05-09",
+      "total": 18587.91,
+      "transacciones": 11
+    },
+    {
+      "fecha": "2026-05-10",
+      "total": 29015.92,
+      "transacciones": 5
+    },
+    {
+      "fecha": "2026-05-11",
+      "total": 26247.46,
+      "transacciones": 12
+    },
+    {
+      "fecha": "2026-05-12",
+      "total": 5893.09,
+      "transacciones": 2
+    },
+    {
+      "fecha": "2026-05-13",
+      "total": 58464.6,
+      "transacciones": 9
+    },
+    {
+      "fecha": "2026-05-14",
+      "total": 18149.95,
+      "transacciones": 10
+    },
+    {
+      "fecha": "2026-05-15",
+      "total": 30214.370000000003,
+      "transacciones": 4
+    },
+    {
+      "fecha": "2026-05-16",
+      "total": 69447.45,
+      "transacciones": 12
+    },
+    {
+      "fecha": "2026-05-17",
+      "total": 39796.71,
+      "transacciones": 8
+    },
+    {
+      "fecha": "2026-05-18",
+      "total": 116437.39,
+      "transacciones": 15
+    },
+    {
+      "fecha": "2026-05-19",
+      "total": 39462.73,
+      "transacciones": 6
+    },
+    {
+      "fecha": "2026-05-20",
+      "total": 36551.71,
+      "transacciones": 9
+    }
+  ],
+  "by_category": [
+    {
+      "categoria": "equipo",
+      "total": 840110.05,
+      "transacciones": 63
+    },
+    {
+      "categoria": "servicio",
+      "total": 268103.31,
+      "transacciones": 47
+    },
+    {
+      "categoria": "alimento",
+      "total": 155521.27,
+      "transacciones": 78
+    },
+    {
+      "categoria": "quimico",
+      "total": 39829.159999999996,
+      "transacciones": 61
+    }
+  ],
+  "by_region": [
+    {
+      "region": "exportacion",
+      "total": 340563.26,
+      "transacciones": 56
+    },
+    {
+      "region": "oriente",
+      "total": 312583.86,
+      "transacciones": 57
+    },
+    {
+      "region": "sierra",
+      "total": 289609.08,
+      "transacciones": 55
+    },
+    {
+      "region": "nacional",
+      "total": 238863.11,
+      "transacciones": 49
+    },
+    {
+      "region": "costa",
+      "total": 121944.48,
+      "transacciones": 32
+    }
+  ],
+  "monthly_last_12_months": [
+    {
+      "mes": "2025-05",
+      "total": 534214.28,
+      "transacciones": 99
+    },
+    {
+      "mes": "2025-06",
+      "total": 1202145.43,
+      "transacciones": 235
+    },
+    {
+      "mes": "2025-07",
+      "total": 1468181.02,
+      "transacciones": 280
+    },
+    {
+      "mes": "2025-08",
+      "total": 1393938.98,
+      "transacciones": 270
+    },
+    {
+      "mes": "2025-09",
+      "total": 1477387.8,
+      "transacciones": 266
+    },
+    {
+      "mes": "2025-10",
+      "total": 1192324.32,
+      "transacciones": 233
+    },
+    {
+      "mes": "2025-11",
+      "total": 1210315.11,
+      "transacciones": 232
+    },
+    {
+      "mes": "2025-12",
+      "total": 1236429.52,
+      "transacciones": 246
+    },
+    {
+      "mes": "2026-01",
+      "total": 1430023.67,
+      "transacciones": 275
+    },
+    {
+      "mes": "2026-02",
+      "total": 1120582.43,
+      "transacciones": 254
+    },
+    {
+      "mes": "2026-03",
+      "total": 1351385.84,
+      "transacciones": 253
+    },
+    {
+      "mes": "2026-04",
+      "total": 1308980.97,
+      "transacciones": 247
+    },
+    {
+      "mes": "2026-05",
+      "total": 775724.27,
+      "transacciones": 158
+    }
+  ],
+  "chart_config": {
+    "primary_color": "#2196F3",
+    "currency_symbol": "$",
+    "date_format": "dd/MM"
+  }
+}

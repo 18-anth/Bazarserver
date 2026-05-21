@@ -1,0 +1,54 @@
+{
+  "generated_at": "2026-05-20T13:23:33.382736",
+  "currency": "USD",
+  "kpis": {
+    "ventas_hoy": {
+      "total": 36551.71,
+      "transacciones": 9,
+      "label": "Ventas Hoy"
+    },
+    "ventas_mes": {
+      "total": 775724.27,
+      "transacciones": 158,
+      "crecimiento_pct": -40.74,
+      "label": "Ventas del Mes"
+    },
+    "ventas_anuales": {
+      "total": 5986697.18,
+      "label": "Ventas del Año"
+    }
+  },
+  "top_productos": [
+    {
+      "nombre": "Bomba Sumergible 2HP",
+      "categoria": "equipo",
+      "unidades": 274,
+      "revenue": 182987.58000000002
+    },
+    {
+      "nombre": "Aireador Paddle Wheel 1HP",
+      "categoria": "equipo",
+      "unidades": 200,
+      "revenue": 173275.23
+    },
+    {
+      "nombre": "Capacitación Personal",
+      "categoria": "servicio",
+      "unidades": 290,
+      "revenue": 107089.83
+    },
+    {
+      "nombre": "Medidor Oxígeno Disuelto",
+      "categoria": "equipo",
+      "unidades": 189,
+      "revenue": 74024.97
+    },
+    {
+      "nombre": "Consultoría Técnica/día",
+      "categoria": "servicio",
+      "unidades": 275,
+      "revenue": 55766.01
+    }
+  ],
+  "last_updated": "2026-05-20T13:23:33Z"
+}

@@ -1,0 +1,30 @@
+{
+  "generated_at": "2026-05-20T13:23:33.386227",
+  "periodo": "ultimos_30_dias",
+  "canales": [
+    {
+      "canal": "online",
+      "revenue": 440285.14,
+      "transacciones": 62,
+      "ticket_promedio": 7101.37
+    },
+    {
+      "canal": "convenio",
+      "revenue": 345857.08,
+      "transacciones": 71,
+      "ticket_promedio": 4871.23
+    },
+    {
+      "canal": "directo",
+      "revenue": 320064.75,
+      "transacciones": 65,
+      "ticket_promedio": 4924.07
+    },
+    {
+      "canal": "distribuidor",
+      "revenue": 197356.82,
+      "transacciones": 51,
+      "ticket_promedio": 3869.74
+    }
+  ]
+}

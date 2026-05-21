@@ -1,0 +1,288 @@
+{
+  "generated_at": "2026-05-20T13:31:41.315184",
+  "environment": "production",
+  "summary": {
+    "periodo_analizado": {
+      "inicio": "2025-05-21T13:23:33",
+      "fin": "2026-05-20T13:23:33",
+      "dias": 364
+    },
+    "totales": {
+      "ingresos_totales": 15701633.64,
+      "transacciones_totales": 3048,
+      "ticket_promedio": 5151.45,
+      "ticket_maximo": 48360.0,
+      "ticket_minimo": 14.53
+    },
+    "periodo_actual": {
+      "ventas_hoy": 36551.71,
+      "transacciones_hoy": 9,
+      "ventas_semana": 350060.31,
+      "ventas_mes": 768372.45,
+      "transacciones_mes": 155
+    }
+  },
+  "by_category": [
+    {
+      "categoria": "equipo",
+      "revenue": 10684103.02,
+      "transacciones": 750,
+      "ticket_promedio": 14245.47,
+      "unidades": 19193,
+      "participacion_pct": 68.04
+    },
+    {
+      "categoria": "servicio",
+      "revenue": 2957472.98,
+      "transacciones": 565,
+      "ticket_promedio": 5234.47,
+      "unidades": 14315,
+      "participacion_pct": 18.84
+    },
+    {
+      "categoria": "alimento",
+      "revenue": 1632224.83,
+      "transacciones": 951,
+      "ticket_promedio": 1716.32,
+      "unidades": 24290,
+      "participacion_pct": 10.4
+    },
+    {
+      "categoria": "quimico",
+      "revenue": 427832.81,
+      "transacciones": 782,
+      "ticket_promedio": 547.1,
+      "unidades": 20152,
+      "participacion_pct": 2.72
+    }
+  ],
+  "by_region": [
+    {
+      "region": "oriente",
+      "revenue": 3322404.38,
+      "transacciones": 656,
+      "ticket_promedio": 5064.64,
+      "participacion_pct": 21.16
+    },
+    {
+      "region": "nacional",
+      "revenue": 3204709.78,
+      "transacciones": 580,
+      "ticket_promedio": 5525.36,
+      "participacion_pct": 20.41
+    },
+    {
+      "region": "sierra",
+      "revenue": 3141323.62,
+      "transacciones": 574,
+      "ticket_promedio": 5472.69,
+      "participacion_pct": 20.01
+    },
+    {
+      "region": "exportacion",
+      "revenue": 3070183.58,
+      "transacciones": 609,
+      "ticket_promedio": 5041.35,
+      "participacion_pct": 19.55
+    },
+    {
+      "region": "costa",
+      "revenue": 2963012.28,
+      "transacciones": 629,
+      "ticket_promedio": 4710.67,
+      "participacion_pct": 18.87
+    }
+  ],
+  "monthly_trend": [
+    {
+      "mes": "2025-05",
+      "revenue": 534214.28,
+      "transacciones": 99,
+      "variacion_pct": 0.0,
+      "tendencia": 534214.28
+    },
+    {
+      "mes": "2025-06",
+      "revenue": 1202145.43,
+      "transacciones": 235,
+      "variacion_pct": 125.03,
+      "tendencia": 868179.86
+    },
+    {
+      "mes": "2025-07",
+      "revenue": 1468181.02,
+      "transacciones": 280,
+      "variacion_pct": 22.13,
+      "tendencia": 1068180.24
+    },
+    {
+      "mes": "2025-08",
+      "revenue": 1393938.98,
+      "transacciones": 270,
+      "variacion_pct": -5.06,
+      "tendencia": 1354755.14
+    },
+    {
+      "mes": "2025-09",
+      "revenue": 1477387.8,
+      "transacciones": 266,
+      "variacion_pct": 5.99,
+      "tendencia": 1446502.6
+    },
+    {
+      "mes": "2025-10",
+      "revenue": 1192324.32,
+      "transacciones": 233,
+      "variacion_pct": -19.3,
+      "tendencia": 1354550.37
+    },
+    {
+      "mes": "2025-11",
+      "revenue": 1210315.11,
+      "transacciones": 232,
+      "variacion_pct": 1.51,
+      "tendencia": 1293342.41
+    },
+    {
+      "mes": "2025-12",
+      "revenue": 1236429.52,
+      "transacciones": 246,
+      "variacion_pct": 2.16,
+      "tendencia": 1213022.98
+    },
+    {
+      "mes": "2026-01",
+      "revenue": 1430023.67,
+      "transacciones": 275,
+      "variacion_pct": 15.66,
+      "tendencia": 1292256.1
+    },
+    {
+      "mes": "2026-02",
+      "revenue": 1120582.43,
+      "transacciones": 254,
+      "variacion_pct": -21.64,
+      "tendencia": 1262345.21
+    },
+    {
+      "mes": "2026-03",
+      "revenue": 1351385.84,
+      "transacciones": 253,
+      "variacion_pct": 20.6,
+      "tendencia": 1300663.98
+    },
+    {
+      "mes": "2026-04",
+      "revenue": 1308980.97,
+      "transacciones": 247,
+      "variacion_pct": -3.14,
+      "tendencia": 1260316.41
+    },
+    {
+      "mes": "2026-05",
+      "revenue": 775724.27,
+      "transacciones": 158,
+      "variacion_pct": -40.74,
+      "tendencia": 1145363.69
+    }
+  ],
+  "top_products": [
+    {
+      "producto_id": 10,
+      "producto_nombre": "Aireador Paddle Wheel 1HP",
+      "categoria": "equipo",
+      "revenue": 4293827.24,
+      "unidades": 4978,
+      "transacciones": 188,
+      "ticket_promedio": 22839.51
+    },
+    {
+      "producto_id": 13,
+      "producto_nombre": "Bomba Sumergible 2HP",
+      "categoria": "equipo",
+      "revenue": 3575164.58,
+      "unidades": 5358,
+      "transacciones": 212,
+      "ticket_promedio": 16863.98
+    },
+    {
+      "producto_id": 12,
+      "producto_nombre": "Medidor Oxígeno Disuelto",
+      "categoria": "equipo",
+      "revenue": 1951197.0,
+      "unidades": 5024,
+      "transacciones": 191,
+      "ticket_promedio": 10215.69
+    },
+    {
+      "producto_id": 16,
+      "producto_nombre": "Capacitación Personal",
+      "categoria": "servicio",
+      "revenue": 1642682.84,
+      "unidades": 4607,
+      "transacciones": 185,
+      "ticket_promedio": 8879.37
+    },
+    {
+      "producto_id": 15,
+      "producto_nombre": "Consultoría Técnica/día",
+      "categoria": "servicio",
+      "revenue": 910468.67,
+      "unidades": 4468,
+      "transacciones": 173,
+      "ticket_promedio": 5262.82
+    },
+    {
+      "producto_id": 11,
+      "producto_nombre": "Sensor pH Digital",
+      "categoria": "equipo",
+      "revenue": 863914.2,
+      "unidades": 3833,
+      "transacciones": 159,
+      "ticket_promedio": 5433.42
+    },
+    {
+      "producto_id": 4,
+      "producto_nombre": "Probiótico Camarón Pro",
+      "categoria": "alimento",
+      "revenue": 539879.24,
+      "unidades": 4403,
+      "transacciones": 169,
+      "ticket_promedio": 3194.55
+    },
+    {
+      "producto_id": 5,
+      "producto_nombre": "Prebiótico Natural",
+      "categoria": "alimento",
+      "revenue": 513511.72,
+      "unidades": 5273,
+      "transacciones": 197,
+      "ticket_promedio": 2606.66
+    },
+    {
+      "producto_id": 14,
+      "producto_nombre": "Análisis de Agua Completo",
+      "categoria": "servicio",
+      "revenue": 404321.47,
+      "unidades": 5240,
+      "transacciones": 207,
+      "ticket_promedio": 1953.24
+    },
+    {
+      "producto_id": 1,
+      "producto_nombre": "Alimento Iniciador 35%",
+      "categoria": "alimento",
+      "revenue": 227269.36,
+      "unidades": 4865,
+      "transacciones": 186,
+      "ticket_promedio": 1221.88
+    }
+  ],
+  "prediction_next_month": {
+    "prediccion_revenue": 1141206.21,
+    "tasa_crecimiento_historica": 8.6,
+    "metodo": "media_movil_ponderada",
+    "confianza": "media",
+    "basado_en_meses": 12
+  }
+}

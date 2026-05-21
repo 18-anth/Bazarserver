@@ -1,0 +1,81 @@
+name: Nicole — Analytics Pipeline
+
+on:
+  schedule:
+    - cron: "0 6 * * *"     # Diario a las 06:00 UTC
+  push:
+    branches: [main]
+    paths:
+      - "python_engine/**"
+      - "data/bazarnicole.db"
+  workflow_dispatch:
+    inputs:
+      periodo_dias:
+        description: "Periodo de analisis en dias (default: 30)"
+        required: false
+        default: "30"
+
+env:
+  DB_PATH:          data/bazarnicole.db
+  JSON_OUTPUT_DIR:  dashboards
+  REPORTS_OUTPUT_DIR: reports/nicole
+  PERIODO_DIAS:     ${{ github.event.inputs.periodo_dias || '30' }}
+
+jobs:
+  analytics:
+    name: Run Analytics Pipeline
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Create directories
+        run: |
+          mkdir -p dashboards reports/nicole backups/nicole exports
+
+      - name: Seed DB if missing
+        run: |
+          if [ ! -f "$DB_PATH" ]; then
+            echo "BD no existe — generando datos de ejemplo..."
+            python -m python_engine.database.seed
+          fi
+
+      - name: ETL — validación de calidad
+        run: python -m python_engine.etl.etl_pipeline
+
+      - name: Analytics — ventas
+        run: python -m python_engine.analytics.sales_analytics
+
+      - name: Analytics — inventario
+        run: python -m python_engine.analytics.inventory_analytics
+
+      - name: Analytics — caja y créditos
+        run: python -m python_engine.analytics.cash_analytics
+
+      - name: Dashboard Flutter
+        run: python -m python_engine.dashboards.build_flutter_dashboard
+
+      - name: Upload dashboards
+        uses: actions/upload-artifact@v4
+        with:
+          name: nicole-dashboards-${{ github.run_id }}
+          path: dashboards/*.json
+          retention-days: 14
+
+      - name: Upload ETL report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: nicole-etl-report-${{ github.run_id }}
+          path: dashboards/etl_report.json
+          retention-days: 7

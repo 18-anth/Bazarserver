@@ -1,0 +1,31 @@
+{
+  "version": "1.0.0",
+  "generated_at": "2026-05-20T13:23:33.386374",
+  "data_files": [
+    {
+      "key": "kpis",
+      "file": "dashboard_kpis.json",
+      "refresh_interval_minutes": 60
+    },
+    {
+      "key": "trends",
+      "file": "sales_trends.json",
+      "refresh_interval_minutes": 360
+    },
+    {
+      "key": "inventory",
+      "file": "inventory_status.json",
+      "refresh_interval_minutes": 30
+    },
+    {
+      "key": "channels",
+      "file": "channel_analytics.json",
+      "refresh_interval_minutes": 120
+    }
+  ],
+  "api_endpoints": {
+    "base_url": "https://api.azaktilza.com",
+    "health": "/health",
+    "analytics": "/api/analytics"
+  }
+}

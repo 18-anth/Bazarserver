@@ -1,0 +1,122 @@
+# ============================================================
+# WORKFLOW: Backup & Scheduled Tasks
+# Descripción: Backups automatizados y tareas de mantenimiento
+# ============================================================
+
+name: 🗄️ Backup & Maintenance
+
+on:
+    schedule:
+        - cron: "0 2 * * *" # Backup diario a las 2 AM UTC
+        - cron: "0 3 * * 0" # Limpieza semanal (domingos 3 AM)
+    workflow_dispatch:
+        inputs:
+            task:
+                description: "Tarea a ejecutar"
+                required: true
+                type: choice
+                options:
+                    - full_backup
+                    - clean_logs
+                    - optimize_db
+                    - sync_flutter_data
+
+env:
+    PYTHON_VERSION: "3.11"
+
+jobs:
+    backup:
+        name: 💾 Database Backup
+        runs-on: ubuntu-latest
+
+        steps:
+            - uses: actions/checkout@v4
+
+            - name: 🐍 Setup Python
+              uses: actions/setup-python@v5
+              with:
+                  python-version: ${{ env.PYTHON_VERSION }}
+
+            - name: 📦 Instalar dependencias
+              run: pip install google-cloud-storage firebase-admin requests cryptography
+
+            - name: 🗄️ Backup SQLite
+              run: python backups/backup_manager.py --type sqlite
+              env:
+                  DB_PATH: data/analytics.db
+                  BACKUP_ENCRYPTION_KEY: ${{ secrets.BACKUP_ENCRYPTION_KEY }}
+
+            - name: ☁️ Subir a Google Cloud Storage
+              run: python backups/upload_gcs.py
+              env:
+                  GCS_BUCKET: ${{ secrets.GCS_BUCKET_NAME }}
+                  GOOGLE_CREDENTIALS: ${{ secrets.GOOGLE_CLOUD_CREDENTIALS }}
+
+            - name: 📤 Guardar backup local como artifact
+              uses: actions/upload-artifact@v4
+              with:
+                  name: db-backup-${{ github.run_id }}
+                  path: backups/*.gz
+                  retention-days: 365
+
+    flutter_sync:
+        name: 📱 Flutter Data Sync
+        runs-on: ubuntu-latest
+        if: github.event.inputs.task == 'sync_flutter_data' || github.event_name == 'schedule'
+
+        steps:
+            - uses: actions/checkout@v4
+
+            - name: 🐍 Setup Python
+              uses: actions/setup-python@v5
+              with:
+                  python-version: ${{ env.PYTHON_VERSION }}
+
+            - name: 📦 Instalar dependencias
+              run: pip install pandas numpy requests firebase-admin
+
+            - name: 📊 Generar datos para Flutter
+              run: python scripts/generate_flutter_json.py
+              env:
+                  FIREBASE_CREDENTIALS: ${{ secrets.FIREBASE_CREDENTIALS }}
+                  FIREBASE_DB_URL: ${{ secrets.FIREBASE_DB_URL }}
+
+            - name: 🔥 Subir JSON a Firebase
+              run: python scripts/upload_to_firebase.py
+              env:
+                  FIREBASE_CREDENTIALS: ${{ secrets.FIREBASE_CREDENTIALS }}
+                  FIREBASE_PROJECT_ID: ${{ secrets.FIREBASE_PROJECT_ID }}
+
+            - name: 📤 Subir JSONs como artifact
+              uses: actions/upload-artifact@v4
+              with:
+                  name: flutter-data-${{ github.run_id }}
+                  path: data/json/
+                  retention-days: 7
+
+    maintenance:
+        name: 🔧 Database Maintenance
+        runs-on: ubuntu-latest
+        if: github.event.inputs.task == 'optimize_db' || github.event.inputs.task == 'clean_logs'
+
+        steps:
+            - uses: actions/checkout@v4
+
+            - name: 🐍 Setup Python
+              uses: actions/setup-python@v5
+              with:
+                  python-version: ${{ env.PYTHON_VERSION }}
+
+            - name: 📦 Instalar dependencias
+              run: pip install sqlalchemy pandas
+
+            - name: 🔧 Optimizar base de datos
+              run: python scripts/optimize_database.py
+              env:
+                  DB_PATH: data/analytics.db
+
+            - name: 🗑️ Limpiar logs antiguos
+              run: python scripts/clean_old_logs.py
+              env:
+                  LOGS_DIR: logs/
+                  MAX_AGE_DAYS: "30"

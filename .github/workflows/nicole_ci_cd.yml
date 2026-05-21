@@ -1,0 +1,106 @@
+name: Nicole — CI/CD Pipeline
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main]
+
+env:
+  DB_PATH: data/bazarnicole.db
+
+jobs:
+  test:
+    name: Tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Seed test DB
+        run: python -m python_engine.database.seed
+
+      - name: Run tests
+        run: python -m pytest tests/test_nicole.py -v --tb=short
+
+      - name: Upload test results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: nicole-test-results-${{ github.run_id }}
+          path: reports/nicole/test_*.txt
+          retention-days: 7
+
+  lint:
+    name: Lint
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install ruff
+      - name: Lint python_engine/
+        run: ruff check python_engine/ --select E,F,W --ignore E501
+
+  integration:
+    name: Integration — Full Pipeline
+    needs: [test, lint]
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    if: github.ref == 'refs/heads/main'
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+      - run: mkdir -p dashboards reports/nicole backups/nicole
+
+      - name: Seed DB
+        run: python -m python_engine.database.seed
+
+      - name: Full pipeline
+        run: |
+          python -m python_engine.etl.etl_pipeline
+          python -m python_engine.analytics.sales_analytics
+          python -m python_engine.analytics.inventory_analytics
+          python -m python_engine.analytics.cash_analytics
+          python -m python_engine.ai.sales_forecast
+          python -m python_engine.ai.business_insights
+          python -m python_engine.dashboards.build_flutter_dashboard
+          python -m python_engine.reports.generate_reports
+          python -m python_engine.utils.backup
+
+      - name: Verify outputs
+        run: |
+          echo "=== Dashboards ==="
+          ls -lh dashboards/
+          echo "=== Reports ==="
+          ls -lh reports/nicole/ || true
+          echo "=== Backups ==="
+          ls -lh backups/nicole/
+
+      - name: Upload all outputs
+        uses: actions/upload-artifact@v4
+        with:
+          name: nicole-full-pipeline-${{ github.run_id }}
+          path: |
+            dashboards/*.json
+            reports/nicole/
+            backups/nicole/*.db.gz
+          retention-days: 14

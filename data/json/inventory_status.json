@@ -1,0 +1,136 @@
+{
+  "generated_at": "2026-05-20T13:23:33.385925",
+  "total_productos": 16,
+  "alertas_criticas": 0,
+  "productos": [
+    {
+      "codigo": "SRV-001",
+      "nombre": "Análisis de Agua Completo",
+      "categoria": "servicio",
+      "precio": 75.0,
+      "stock": 90,
+      "estado_stock": "normal"
+    },
+    {
+      "codigo": "EQU-002",
+      "nombre": "Sensor pH Digital",
+      "categoria": "equipo",
+      "precio": 220.0,
+      "stock": 110,
+      "estado_stock": "normal"
+    },
+    {
+      "codigo": "SRV-003",
+      "nombre": "Capacitación Personal",
+      "categoria": "servicio",
+      "precio": 350.0,
+      "stock": 114,
+      "estado_stock": "normal"
+    },
+    {
+      "codigo": "ALI-003",
+      "nombre": "Alimento Engorde 25%",
+      "categoria": "alimento",
+      "precio": 32.5,
+      "stock": 162,
+      "estado_stock": "normal"
+    },
+    {
+      "codigo": "QUI-001",
+      "nombre": "Desinfectante BioPool",
+      "categoria": "quimico",
+      "precio": 28.0,
+      "stock": 183,
+      "estado_stock": "normal"
+    },
+    {
+      "codigo": "ALI-004",
+      "nombre": "Probiótico Camarón Pro",
+      "categoria": "alimento",
+      "precio": 120.0,
+      "stock": 184,
+      "estado_stock": "normal"
+    },
+    {
+      "codigo": "EQU-004",
+      "nombre": "Bomba Sumergible 2HP",
+      "categoria": "equipo",
+      "precio": 650.0,
+      "stock": 251,
+      "estado_stock": "normal"
+    },
+    {
+      "codigo": "SRV-002",
+      "nombre": "Consultoría Técnica/día",
+      "categoria": "servicio",
+      "precio": 200.0,
+      "stock": 302,
+      "estado_stock": "normal"
+    },
+    {
+      "codigo": "EQU-003",
+      "nombre": "Medidor Oxígeno Disuelto",
+      "categoria": "equipo",
+      "precio": 380.0,
+      "stock": 350,
+      "estado_stock": "normal"
+    },
+    {
+      "codigo": "EQU-001",
+      "nombre": "Aireador Paddle Wheel 1HP",
+      "categoria": "equipo",
+      "precio": 850.0,
+      "stock": 372,
+      "estado_stock": "normal"
+    },
+    {
+      "codigo": "ALI-002",
+      "nombre": "Alimento Crecimiento 30%",
+      "categoria": "alimento",
+      "precio": 38.0,
+      "stock": 382,
+      "estado_stock": "normal"
+    },
+    {
+      "codigo": "QUI-004",
+      "nombre": "Zeolita Natural",
+      "categoria": "quimico",
+      "precio": 18.0,
+      "stock": 398,
+      "estado_stock": "normal"
+    },
+    {
+      "codigo": "ALI-005",
+      "nombre": "Prebiótico Natural",
+      "categoria": "alimento",
+      "precio": 95.0,
+      "stock": 422,
+      "estado_stock": "normal"
+    },
+    {
+      "codigo": "QUI-003",
+      "nombre": "Fertilizante Urea",
+      "categoria": "quimico",
+      "precio": 22.5,
+      "stock": 463,
+      "estado_stock": "normal"
+    },
+    {
+      "codigo": "ALI-001",
+      "nombre": "Alimento Iniciador 35%",
+      "categoria": "alimento",
+      "precio": 45.5,
+      "stock": 475,
+      "estado_stock": "normal"
+    },
+    {
+      "codigo": "QUI-002",
+      "nombre": "Cal Hidratada Agrícola",
+      "categoria": "quimico",
+      "precio": 15.0,
+      "stock": 490,
+      "estado_stock": "normal"
+    }
+  ],
+  "alertas": []
+}

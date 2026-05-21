@@ -1,0 +1,17 @@
+product_id,product_name,category,store,stock,estado
+97,Billeteras #1,Billeteras,Bazar,1,STOCK BAJO
+140,Lapices de colores #2,Lapices de colores,Tienda,1,STOCK BAJO
+195,Pilas #3,Pilas,Tienda,1,STOCK BAJO
+206,Cepillo de dientes #1,Cepillo de dientes,Tienda,1,STOCK BAJO
+44,Pelotas #3,Pelotas,Bazar,2,STOCK BAJO
+54,Mochilas #3,Mochilas,Bazar,2,STOCK BAJO
+152,Goma #2,Goma,Tienda,2,STOCK BAJO
+11,Carteras #3,Carteras,Bazar,3,STOCK BAJO
+20,Juguetes #6,Juguetes,Bazar,3,STOCK BAJO
+24,Portarretratos #3,Portarretratos,Bazar,3,STOCK BAJO
+51,Zapatillas #6,Zapatillas,Bazar,3,STOCK BAJO
+74,Joyeria #2,Joyeria,Bazar,3,STOCK BAJO
+127,Papel crepe #7,Papel crepe,Tienda,3,STOCK BAJO
+50,Zapatillas #5,Zapatillas,Bazar,5,STOCK BAJO
+89,Esmaltes y labiales #4,Esmaltes y labiales,Bazar,5,STOCK BAJO
+199,Calculadora #4,Calculadora,Tienda,5,STOCK BAJO

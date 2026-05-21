@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nicole — Centro de Correos</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --blue: #1565C0; --blue-light: #E3F2FD; --green: #2E7D32;
+      --orange: #E65100; --red: #C62828; --gray: #f5f7fa;
+      --border: #e0e0e0; --text: #212121; --sub: #616161;
+    }
+    body { font-family: 'Segoe UI', Arial, sans-serif; background: var(--gray); color: var(--text); }
+
+    /* ── Header ── */
+    header {
+      background: var(--blue); color: #fff; padding: 18px 32px;
+      display: flex; align-items: center; gap: 14px;
+      box-shadow: 0 2px 8px rgba(0,0,0,.2);
+    }
+    header h1 { font-size: 20px; font-weight: 700; }
+    header p  { font-size: 12px; opacity: .75; margin-top: 2px; }
+    .badge { background: rgba(255,255,255,.2); border-radius: 20px; padding: 3px 12px; font-size: 11px; margin-left: auto; }
+
+    /* ── Layout ── */
+    .container { max-width: 1100px; margin: 28px auto; padding: 0 20px; display: grid; gap: 24px; }
+
+    /* ── Cards ── */
+    .card { background: #fff; border-radius: 10px; box-shadow: 0 1px 4px rgba(0,0,0,.1); overflow: hidden; }
+    .card-header { padding: 14px 20px; border-bottom: 1px solid var(--border); display: flex; align-items: center; gap: 8px; }
+    .card-header h2 { font-size: 15px; font-weight: 600; }
+    .card-body { padding: 20px; }
+
+    /* ── Quick-send grid ── */
+    .quick-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 14px; }
+    .quick-btn {
+      border: 2px solid var(--border); border-radius: 8px; padding: 16px 12px;
+      text-align: center; cursor: pointer; background: #fff; transition: all .18s;
+    }
+    .quick-btn:hover { border-color: var(--blue); background: var(--blue-light); }
+    .quick-btn .icon { font-size: 28px; display: block; margin-bottom: 8px; }
+    .quick-btn .label { font-size: 13px; font-weight: 600; color: var(--blue); }
+    .quick-btn .desc  { font-size: 11px; color: var(--sub); margin-top: 3px; }
+
+    /* ── Form ── */
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    @media(max-width: 600px) { .form-grid { grid-template-columns: 1fr; } }
+    .field { display: flex; flex-direction: column; gap: 5px; }
+    .field label { font-size: 12px; font-weight: 600; color: var(--sub); text-transform: uppercase; }
+    .field input, .field select, .field textarea {
+      border: 1px solid var(--border); border-radius: 6px; padding: 9px 12px;
+      font-size: 14px; font-family: inherit; width: 100%; transition: border .15s;
+    }
+    .field input:focus, .field select:focus, .field textarea:focus {
+      outline: none; border-color: var(--blue);
+    }
+    .field.full { grid-column: 1 / -1; }
+    textarea { resize: vertical; min-height: 90px; }
+
+    /* ── Buttons ── */
+    .btn {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 10px 22px; border-radius: 6px; font-size: 14px; font-weight: 600;
+      border: none; cursor: pointer; transition: opacity .15s;
+    }
+    .btn:hover { opacity: .85; }
+    .btn-primary { background: var(--blue); color: #fff; }
+    .btn-success { background: var(--green); color: #fff; }
+    .btn-danger  { background: var(--red);   color: #fff; }
+    .btn:disabled { opacity: .45; cursor: not-allowed; }
+
+    /* ── Log ── */
+    #log {
+      background: #0d1117; color: #58a6ff; border-radius: 8px;
+      padding: 16px; font-family: 'Courier New', monospace; font-size: 13px;
+      min-height: 120px; max-height: 280px; overflow-y: auto;
+      white-space: pre-wrap; word-break: break-all;
+    }
+    .log-ok  { color: #56d364; }
+    .log-err { color: #f85149; }
+    .log-info{ color: #58a6ff; }
+
+    /* ── Status pill ── */
+    .status { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; font-weight: 600;
+               padding: 3px 10px; border-radius: 20px; }
+    .status.ok  { background: #E8F5E9; color: var(--green); }
+    .status.err { background: #FFEBEE; color: var(--red); }
+    .status.idle{ background: var(--blue-light); color: var(--blue); }
+
+    /* ── Spinner ── */
+    .spinner { width: 18px; height: 18px; border: 3px solid rgba(255,255,255,.3);
+               border-top-color: #fff; border-radius: 50%; animation: spin .7s linear infinite; display: none; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+  </style>
+</head>
+<body>
+
+<header>
+  <span style="font-size:26px">📧</span>
+  <div>
+    <h1>Centro de Correos — Nicole</h1>
+    <p>Bazar &amp; Papelería Nicole · Motor Gmail SMTP</p>
+  </div>
+  <span class="badge" id="server-status">● Conectado</span>
+</header>
+
+<div class="container">
+
+  <!-- ── Envío rápido ── -->
+  <div class="card">
+    <div class="card-header">
+      <span>⚡</span><h2>Envío Rápido</h2>
+    </div>
+    <div class="card-body">
+      <div class="quick-grid">
+        <div class="quick-btn" onclick="quickSend('sales_report')">
+          <span class="icon">📊</span>
+          <div class="label">Reporte Ventas</div>
+          <div class="desc">KPIs + CSV adjunto</div>
+        </div>
+        <div class="quick-btn" onclick="quickSend('stock_alert')">
+          <span class="icon">⚠️</span>
+          <div class="label">Alerta Stock</div>
+          <div class="desc">Productos bajos</div>
+        </div>
+        <div class="quick-btn" onclick="quickSend('analytics')">
+          <span class="icon">🤖</span>
+          <div class="label">Analytics IA</div>
+          <div class="desc">Insights + forecast</div>
+        </div>
+        <div class="quick-btn" onclick="quickSend('backup')">
+          <span class="icon">💾</span>
+          <div class="label">Backup</div>
+          <div class="desc">Notificación SQLite</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Envío de factura / PDF ── -->
+  <div class="card">
+    <div class="card-header">
+      <span>📄</span><h2>Enviar Factura / PDF</h2>
+    </div>
+    <div class="card-body">
+      <div class="form-grid">
+        <div class="field">
+          <label>Destinatario *</label>
+          <input id="f-recipient" type="email" placeholder="cliente@gmail.com"/>
+        </div>
+        <div class="field">
+          <label>Asunto</label>
+          <input id="f-subject" type="text" value="Tu factura de Nicole"/>
+        </div>
+        <div class="field full">
+          <label>Cuerpo HTML</label>
+          <textarea id="f-body">&lt;h2&gt;Hola, adjunto tu documento.&lt;/h2&gt;&lt;p&gt;Gracias por tu preferencia.&lt;/p&gt;</textarea>
+        </div>
+        <div class="field full">
+          <label>PDF (base64 o seleccionar archivo)</label>
+          <input type="file" id="f-file" accept=".pdf" onchange="loadFile()"/>
+          <textarea id="f-b64" placeholder="...o pega aquí el base64 del PDF..." style="margin-top:8px;font-size:11px;height:60px"></textarea>
+        </div>
+      </div>
+      <div style="margin-top:16px; display:flex; gap:10px; align-items:center">
+        <button class="btn btn-primary" id="send-btn" onclick="sendInvoice()">
+          <div class="spinner" id="send-spinner"></div>
+          <span id="send-label">📤 Enviar correo</span>
+        </button>
+        <span id="send-status" class="status idle">En espera</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Log de actividad ── -->
+  <div class="card">
+    <div class="card-header" style="justify-content:space-between">
+      <div style="display:flex;align-items:center;gap:8px"><span>🖥️</span><h2>Log de Actividad</h2></div>
+      <button class="btn" style="background:#eee;color:#333;padding:6px 14px;font-size:12px" onclick="clearLog()">Limpiar</button>
+    </div>
+    <div class="card-body" style="padding:14px">
+      <div id="log">Listo. Esperando envíos...</div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+  const BASE = '';
+
+  // ── Log ───────────────────────────────────────────────────────────────────
+  function log(msg, cls='log-info') {
+    const el = document.getElementById('log');
+    const ts = new Date().toLocaleTimeString();
+    el.innerHTML += `\n<span class="${cls}">[${ts}] ${msg}</span>`;
+    el.scrollTop = el.scrollHeight;
+  }
+  function clearLog() { document.getElementById('log').innerHTML = 'Log limpiado.'; }
+
+  // ── Cargar PDF como base64 ─────────────────────────────────────────────────
+  function loadFile() {
+    const file = document.getElementById('f-file').files[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = e => {
+      // strip "data:application/pdf;base64," prefix
+      const b64 = e.target.result.split(',')[1];
+      document.getElementById('f-b64').value = b64;
+      log(`PDF cargado: ${file.name} (${(file.size/1024).toFixed(1)} KB)`);
+    };
+    reader.readAsDataURL(file);
+  }
+
+  // ── Enviar factura/PDF ─────────────────────────────────────────────────────
+  async function sendInvoice() {
+    const recipient = document.getElementById('f-recipient').value.trim();
+    const subject   = document.getElementById('f-subject').value.trim();
+    const html_body = document.getElementById('f-body').value.trim();
+    const pdf_base64= document.getElementById('f-b64').value.trim();
+
+    if (!recipient) { log('❌ El destinatario es obligatorio', 'log-err'); return; }
+    if (!pdf_base64){ log('❌ Selecciona o pega el PDF en base64', 'log-err'); return; }
+
+    setBusy(true);
+    log(`📤 Enviando a ${recipient}…`);
+
+    try {
+      const res = await fetch(`${BASE}/send-invoice`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ recipient, subject, html_body, pdf_base64 })
+      });
+      const data = await res.json();
+      if (res.ok) {
+        log(`✅ Enviado a ${data.to}`, 'log-ok');
+        setStatus('ok', '✅ Enviado');
+      } else {
+        log(`❌ Error ${res.status}: ${data.detail}`, 'log-err');
+        setStatus('err', '❌ Error');
+      }
+    } catch(e) {
+      log(`❌ Sin conexión: ${e}`, 'log-err');
+      setStatus('err', '❌ Sin conexión');
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  // ── Envío rápido (llama al CLI de Python via endpoint) ───────────────────
+  async function quickSend(type) {
+    log(`⚡ Iniciando envío rápido: ${type}…`);
+    try {
+      const res = await fetch(`${BASE}/quick-send`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ type })
+      });
+      const data = await res.json();
+      if (res.ok) {
+        log(`✅ ${type} → ${data.message}`, 'log-ok');
+      } else {
+        log(`❌ ${data.detail}`, 'log-err');
+      }
+    } catch(e) {
+      log(`❌ Sin conexión: ${e}`, 'log-err');
+    }
+  }
+
+  // ── Helpers UI ────────────────────────────────────────────────────────────
+  function setBusy(busy) {
+    document.getElementById('send-btn').disabled = busy;
+    document.getElementById('send-spinner').style.display = busy ? 'block' : 'none';
+    document.getElementById('send-label').textContent = busy ? 'Enviando…' : '📤 Enviar correo';
+  }
+  function setStatus(type, text) {
+    const el = document.getElementById('send-status');
+    el.className = `status ${type}`;
+    el.textContent = text;
+    setTimeout(() => { el.className = 'status idle'; el.textContent = 'En espera'; }, 5000);
+  }
+
+  // ── Health check al cargar ─────────────────────────────────────────────────
+  fetch('/health').then(r => r.json()).then(d => {
+    document.getElementById('server-status').textContent = `● ${d.status === 'ok' ? 'Conectado' : 'Error'}`;
+  }).catch(() => {
+    document.getElementById('server-status').textContent = '● Sin conexión';
+  });
+</script>
+</body>
+</html>
+</html>

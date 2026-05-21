@@ -1,0 +1,134 @@
+{
+  "generado_en": "2026-05-20T18:13:51.744540",
+  "empresa": "Bazar & Papeleria Nicole",
+  "modelo": "LinearRegression + Rolling Features",
+  "dias_historicos_usados": 365,
+  "forecast_30_dias": [
+    {
+      "fecha": "2026-05-21",
+      "revenue_predicho": 5315.79
+    },
+    {
+      "fecha": "2026-05-22",
+      "revenue_predicho": 5020.97
+    },
+    {
+      "fecha": "2026-05-23",
+      "revenue_predicho": 5285.59
+    },
+    {
+      "fecha": "2026-05-24",
+      "revenue_predicho": 5039.86
+    },
+    {
+      "fecha": "2026-05-25",
+      "revenue_predicho": 5104.58
+    },
+    {
+      "fecha": "2026-05-26",
+      "revenue_predicho": 4688.71
+    },
+    {
+      "fecha": "2026-05-27",
+      "revenue_predicho": 5119.45
+    },
+    {
+      "fecha": "2026-05-28",
+      "revenue_predicho": 5104.5
+    },
+    {
+      "fecha": "2026-05-29",
+      "revenue_predicho": 5025.89
+    },
+    {
+      "fecha": "2026-05-30",
+      "revenue_predicho": 4960.64
+    },
+    {
+      "fecha": "2026-05-31",
+      "revenue_predicho": 5273.11
+    },
+    {
+      "fecha": "2026-06-01",
+      "revenue_predicho": 4803.39
+    },
+    {
+      "fecha": "2026-06-02",
+      "revenue_predicho": 5035.38
+    },
+    {
+      "fecha": "2026-06-03",
+      "revenue_predicho": 4807.67
+    },
+    {
+      "fecha": "2026-06-04",
+      "revenue_predicho": 4973.98
+    },
+    {
+      "fecha": "2026-06-05",
+      "revenue_predicho": 4928.5
+    },
+    {
+      "fecha": "2026-06-06",
+      "revenue_predicho": 4979.54
+    },
+    {
+      "fecha": "2026-06-07",
+      "revenue_predicho": 4971.84
+    },
+    {
+      "fecha": "2026-06-08",
+      "revenue_predicho": 4785.1
+    },
+    {
+      "fecha": "2026-06-09",
+      "revenue_predicho": 4817.31
+    },
+    {
+      "fecha": "2026-06-10",
+      "revenue_predicho": 4867.94
+    },
+    {
+      "fecha": "2026-06-11",
+      "revenue_predicho": 4885.71
+    },
+    {
+      "fecha": "2026-06-12",
+      "revenue_predicho": 4889.84
+    },
+    {
+      "fecha": "2026-06-13",
+      "revenue_predicho": 4899.23
+    },
+    {
+      "fecha": "2026-06-14",
+      "revenue_predicho": 4971.01
+    },
+    {
+      "fecha": "2026-06-15",
+      "revenue_predicho": 4729.87
+    },
+    {
+      "fecha": "2026-06-16",
+      "revenue_predicho": 4758.99
+    },
+    {
+      "fecha": "2026-06-17",
+      "revenue_predicho": 4788.71
+    },
+    {
+      "fecha": "2026-06-18",
+      "revenue_predicho": 4793.51
+    },
+    {
+      "fecha": "2026-06-19",
+      "revenue_predicho": 4861.2
+    }
+  ],
+  "resumen_forecast": {
+    "revenue_total_predicho": 148487.81,
+    "promedio_diario_predicho": 4949.59,
+    "promedio_diario_historico": 5298.94,
+    "variacion_esperada_pct": -6.6
+  }
+}

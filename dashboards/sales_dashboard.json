@@ -1,0 +1,390 @@
+{
+  "generado_en": "2026-05-20T18:13:49.893744",
+  "empresa": "Bazar & Papeleria Nicole",
+  "periodo_dias": 30,
+  "kpis": {
+    "revenue_total": 165229.78,
+    "transacciones": 1466,
+    "ticket_promedio": 112.71,
+    "items_vendidos": 10850,
+    "margen_total": 78996.34,
+    "margen_porcentaje": 47.8
+  },
+  "variacion_revenue_pct": -6.4,
+  "por_local": [
+    {
+      "local": "Tienda",
+      "revenue": 90473.54,
+      "transacciones": 744
+    },
+    {
+      "local": "Bazar",
+      "revenue": 74756.24,
+      "transacciones": 722
+    }
+  ],
+  "top_categorias": [
+    {
+      "categoria": "Papel crepe",
+      "revenue": 7696.1,
+      "items": 350,
+      "transacciones": 128
+    },
+    {
+      "categoria": "Calculadora",
+      "revenue": 7124.26,
+      "items": 290,
+      "transacciones": 108
+    },
+    {
+      "categoria": "Cintas",
+      "revenue": 6948.62,
+      "items": 390,
+      "transacciones": 150
+    },
+    {
+      "categoria": "Vinchas",
+      "revenue": 6571.3,
+      "items": 276,
+      "transacciones": 110
+    },
+    {
+      "categoria": "Esmaltes y labiales",
+      "revenue": 6536.3,
+      "items": 468,
+      "transacciones": 166
+    },
+    {
+      "categoria": "Silicona",
+      "revenue": 6116.24,
+      "items": 460,
+      "transacciones": 164
+    },
+    {
+      "categoria": "Desodorantes",
+      "revenue": 6110.38,
+      "items": 392,
+      "transacciones": 136
+    },
+    {
+      "categoria": "Tijera",
+      "revenue": 5687.86,
+      "items": 236,
+      "transacciones": 88
+    },
+    {
+      "categoria": "Llaveros",
+      "revenue": 5160.98,
+      "items": 300,
+      "transacciones": 118
+    },
+    {
+      "categoria": "Zapatillas",
+      "revenue": 4789.64,
+      "items": 308,
+      "transacciones": 114
+    }
+  ],
+  "top_productos": [
+    {
+      "id": 190,
+      "nombre": "Tijera #2",
+      "categoria": "Tijera",
+      "revenue": 3210.96,
+      "unidades": 102,
+      "margen_unitario": 17.06
+    },
+    {
+      "id": 127,
+      "nombre": "Papel crepe #7",
+      "categoria": "Papel crepe",
+      "revenue": 2902.72,
+      "unidades": 94,
+      "margen_unitario": 16.07
+    },
+    {
+      "id": 69,
+      "nombre": "Vinchas #3",
+      "categoria": "Vinchas",
+      "revenue": 2517.12,
+      "unidades": 72,
+      "margen_unitario": 20.48
+    },
+    {
+      "id": 196,
+      "nombre": "Calculadora #1",
+      "categoria": "Calculadora",
+      "revenue": 2343.12,
+      "unidades": 78,
+      "margen_unitario": 15.27
+    },
+    {
+      "id": 145,
+      "nombre": "Resaltadores #3",
+      "categoria": "Resaltadores",
+      "revenue": 2259.96,
+      "unidades": 74,
+      "margen_unitario": 17.0
+    },
+    {
+      "id": 48,
+      "nombre": "Zapatillas #3",
+      "categoria": "Zapatillas",
+      "revenue": 2219.26,
+      "unidades": 74,
+      "margen_unitario": 15.82
+    },
+    {
+      "id": 198,
+      "nombre": "Calculadora #3",
+      "categoria": "Calculadora",
+      "revenue": 2073.24,
+      "unidades": 78,
+      "margen_unitario": 13.23
+    },
+    {
+      "id": 225,
+      "nombre": "Desodorantes #4",
+      "categoria": "Desodorantes",
+      "revenue": 2064.24,
+      "unidades": 72,
+      "margen_unitario": 15.75
+    },
+    {
+      "id": 55,
+      "nombre": "Mochilas #4",
+      "categoria": "Mochilas",
+      "revenue": 1931.4,
+      "unidades": 60,
+      "margen_unitario": 18.46
+    },
+    {
+      "id": 95,
+      "nombre": "Audifonos #2",
+      "categoria": "Audifonos",
+      "revenue": 1926.96,
+      "unidades": 62,
+      "margen_unitario": 18.46
+    },
+    {
+      "id": 61,
+      "nombre": "Accesorios para fiestas #1",
+      "categoria": "Accesorios para fiestas",
+      "revenue": 1841.84,
+      "unidades": 56,
+      "margen_unitario": 18.92
+    },
+    {
+      "id": 26,
+      "nombre": "Accesorios de cocina #2",
+      "categoria": "Accesorios de cocina",
+      "revenue": 1813.5,
+      "unidades": 62,
+      "margen_unitario": 15.17
+    },
+    {
+      "id": 98,
+      "nombre": "Billeteras #2",
+      "categoria": "Billeteras",
+      "revenue": 1739.92,
+      "unidades": 56,
+      "margen_unitario": 18.03
+    },
+    {
+      "id": 158,
+      "nombre": "Silicona #4",
+      "categoria": "Silicona",
+      "revenue": 1704.36,
+      "unidades": 84,
+      "margen_unitario": 7.34
+    },
+    {
+      "id": 59,
+      "nombre": "Loncheras #4",
+      "categoria": "Loncheras",
+      "revenue": 1667.0,
+      "unidades": 50,
+      "margen_unitario": 19.46
+    }
+  ],
+  "tendencia_diaria": [
+    {
+      "fecha": "2026-04-20",
+      "revenue": 6261.54,
+      "transacciones": 54
+    },
+    {
+      "fecha": "2026-04-21",
+      "revenue": 7405.48,
+      "transacciones": 72
+    },
+    {
+      "fecha": "2026-04-22",
+      "revenue": 4245.04,
+      "transacciones": 48
+    },
+    {
+      "fecha": "2026-04-23",
+      "revenue": 6176.1,
+      "transacciones": 44
+    },
+    {
+      "fecha": "2026-04-24",
+      "revenue": 3707.74,
+      "transacciones": 38
+    },
+    {
+      "fecha": "2026-04-25",
+      "revenue": 7058.4,
+      "transacciones": 46
+    },
+    {
+      "fecha": "2026-04-26",
+      "revenue": 4231.38,
+      "transacciones": 36
+    },
+    {
+      "fecha": "2026-04-27",
+      "revenue": 5485.36,
+      "transacciones": 58
+    },
+    {
+      "fecha": "2026-04-28",
+      "revenue": 8218.54,
+      "transacciones": 62
+    },
+    {
+      "fecha": "2026-04-29",
+      "revenue": 4008.9,
+      "transacciones": 30
+    },
+    {
+      "fecha": "2026-04-30",
+      "revenue": 9708.7,
+      "transacciones": 76
+    },
+    {
+      "fecha": "2026-05-01",
+      "revenue": 1242.12,
+      "transacciones": 12
+    },
+    {
+      "fecha": "2026-05-02",
+      "revenue": 3885.82,
+      "transacciones": 42
+    },
+    {
+      "fecha": "2026-05-03",
+      "revenue": 5397.0,
+      "transacciones": 44
+    },
+    {
+      "fecha": "2026-05-04",
+      "revenue": 5325.74,
+      "transacciones": 60
+    },
+    {
+      "fecha": "2026-05-05",
+      "revenue": 2732.74,
+      "transacciones": 20
+    },
+    {
+      "fecha": "2026-05-06",
+      "revenue": 5544.64,
+      "transacciones": 52
+    },
+    {
+      "fecha": "2026-05-07",
+      "revenue": 6171.2,
+      "transacciones": 52
+    },
+    {
+      "fecha": "2026-05-08",
+      "revenue": 7115.48,
+      "transacciones": 68
+    },
+    {
+      "fecha": "2026-05-09",
+      "revenue": 5910.32,
+      "transacciones": 44
+    },
+    {
+      "fecha": "2026-05-10",
+      "revenue": 4491.08,
+      "transacciones": 48
+    },
+    {
+      "fecha": "2026-05-11",
+      "revenue": 5952.88,
+      "transacciones": 52
+    },
+    {
+      "fecha": "2026-05-12",
+      "revenue": 3815.74,
+      "transacciones": 36
+    },
+    {
+      "fecha": "2026-05-13",
+      "revenue": 4104.54,
+      "transacciones": 48
+    },
+    {
+      "fecha": "2026-05-14",
+      "revenue": 7585.9,
+      "transacciones": 76
+    },
+    {
+      "fecha": "2026-05-15",
+      "revenue": 5950.64,
+      "transacciones": 40
+    },
+    {
+      "fecha": "2026-05-16",
+      "revenue": 2516.02,
+      "transacciones": 24
+    },
+    {
+      "fecha": "2026-05-17",
+      "revenue": 6327.16,
+      "transacciones": 54
+    },
+    {
+      "fecha": "2026-05-18",
+      "revenue": 3362.64,
+      "transacciones": 38
+    },
+    {
+      "fecha": "2026-05-19",
+      "revenue": 7930.88,
+      "transacciones": 60
+    },
+    {
+      "fecha": "2026-05-20",
+      "revenue": 3360.06,
+      "transacciones": 32
+    }
+  ],
+  "por_metodo_pago": [
+    {
+      "metodo": "Efectivo",
+      "revenue": 45608.02,
+      "transacciones": 392
+    },
+    {
+      "metodo": "Tarjeta credito",
+      "revenue": 40643.08,
+      "transacciones": 370
+    },
+    {
+      "metodo": "Transferencia",
+      "revenue": 40093.82,
+      "transacciones": 364
+    },
+    {
+      "metodo": "Tarjeta debito",
+      "revenue": 38884.86,
+      "transacciones": 340
+    }
+  ],
+  "productos_lentos": []
+}

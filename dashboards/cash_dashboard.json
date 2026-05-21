@@ -1,0 +1,52 @@
+{
+  "generado_en": "2026-05-20T18:13:50.740809",
+  "empresa": "Bazar & Papeleria Nicole",
+  "periodo_dias": 30,
+  "kpis_caja": {
+    "ingresos_totales": 165229.78,
+    "egresos_totales": 0.0,
+    "flujo_neto": 165229.78,
+    "sesiones_cerradas": 124
+  },
+  "por_metodo_pago": [
+    {
+      "metodo": "Efectivo",
+      "total": 45608.02,
+      "movimientos": 392
+    },
+    {
+      "metodo": "Tarjeta credito",
+      "total": 40643.08,
+      "movimientos": 370
+    },
+    {
+      "metodo": "Transferencia",
+      "total": 40093.82,
+      "movimientos": 364
+    },
+    {
+      "metodo": "Tarjeta debito",
+      "total": 38884.86,
+      "movimientos": 340
+    }
+  ],
+  "ingresos_por_local": [
+    {
+      "local": "Tienda",
+      "ingresos": 90473.54,
+      "movimientos": 744
+    },
+    {
+      "local": "Bazar",
+      "ingresos": 74756.24,
+      "movimientos": 722
+    }
+  ],
+  "creditos": {
+    "total_emitido": 153426.64,
+    "total_cobrado": 44490.88,
+    "total_pendiente": 108935.76,
+    "cuentas_pendientes": 1336,
+    "tasa_cobro_pct": 29.0
+  }
+}
